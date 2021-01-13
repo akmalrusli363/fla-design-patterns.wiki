@@ -1,4 +1,4 @@
-<p align="center" style="text-align:center"><img src="./img/oh-my-patt.png#center" alt="Oh-My-Patt Design Patterns" /></p>
+<p align="center" style="text-align:center"><img src="image/oh-my-patt.png#center" alt="Oh-My-Patt Design Patterns" /></p>
 
 > The series of design patterns in COMP6122 - Framework Layer Architectures.
 
@@ -12,32 +12,32 @@ Materi Design Pattern ini sebagian diambil dari buku "Design Patterns: Elements 
 
 Design Pattern terbagi menjadi 3 bagian:
 
-1. [Creational Design Patterns](Creational)
-2. [Structural Design Patterns](Structural)
-3. [Behavioral Design Patterns](Behavioral)
+1. [Creational Design Patterns](Creational-Design-Patterns)
+2. [Structural Design Patterns](Structural-Design-Patterns)
+3. [Behavioral Design Patterns](Behavioral-Design-Patterns)
 
 ## Creational Design Patterns
 
-<p align="center" style="text-align:center"><img src="img/creational.png" alt="Creational Design Patterns" height="200" class="thumbnail" /></p>
+<p align="center" style="text-align:center"><img src="image/creational.png" alt="Creational Design Patterns" height="200" class="thumbnail" /></p>
 
-<p align="center" style="text-align:center"><img src="img/creational/creational-model.png" alt="Creational Design Patterns Model" class="center" /></p>
+<p align="center" style="text-align:center"><img src="image/creational/creational-model.png" alt="Creational Design Patterns Model" class="center" /></p>
 
 Merupakan design pattern yang berperan dalam pembuatan object maupun deklarasi object untuk mempermudah pemakaian kembali code dan meningkatkan fleksibilitas dalam hierarki class.
 
 Ada 5 jenis creational design patterns:
 
 1. [Singleton](Singleton)
-2. [Factory Method](Creational/Factory-Method)
-3. [Abstract Method](Creational/Abstract-Method)
+2. [Factory Method](Factory-Method)
+3. [Abstract Method](Abstract-Method)
 4. [Builder](Builder)
 5. [Prototype](Prototype)
 
 
 ## Structural Design Patterns
 
-<p align="center" style="text-align:center"><img src="img/structural.png" alt="Structural Design Patterns" height="200" class="thumbnail" /></p>
+<p align="center" style="text-align:center"><img src="image/structural.png" alt="Structural Design Patterns" height="200" class="thumbnail" /></p>
 
-<p align="center" style="text-align:center"><img src="img/structural/structural-model.png" alt="Structural Design Patterns Model" class="center" /></p>
+<p align="center" style="text-align:center"><img src="image/structural/structural-model.png" alt="Structural Design Patterns Model" class="center" /></p>
 
 Merupakan design pattern yang berperan dalam strukturisasi object untuk memudahkan skalabilitas _(scalability)_ dengan menjamin fleksibilitas dan efisiensi dari class itu sendiri.
 
@@ -53,9 +53,9 @@ Ada 7 jenis structual design patterns:
 
 ## Behavioral Design Patterns
 
-<p align="center" style="text-align:center"><img src="img/behavioral.png" alt="Behavioral Design Patterns" height="200" class="thumbnail" /></p>
+<p align="center" style="text-align:center"><img src="image/behavioral.png" alt="Behavioral Design Patterns" height="200" class="thumbnail" /></p>
 
-<p align="center" style="text-align:center"><img src="img/behavioral/behavioral-model.png" alt="Behavioral Design Patterns Model" class="center" /></p>
+<p align="center" style="text-align:center"><img src="image/behavioral/behavioral-model.png" alt="Behavioral Design Patterns Model" class="center" /></p>
 
 Merupakan design pattern yang melibatkan fungsionalitas dalam suatu class baik pemakaian algoritma maupun relasi antar class/object.
 
