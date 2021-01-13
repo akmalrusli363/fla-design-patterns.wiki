@@ -1,18 +1,18 @@
 [Source Code](../tree/main/src/ohmypatt/patt/creational/builder) | [refactoring.guru](https://refactoring.guru/design-patterns/builder) | [sourcemaking.com](https://sourcemaking.com/design_patterns/builder)
 
-![Builder](https://refactoring.guru/images/patterns/content/builder/builder-en.png#center "Builder")
+![Builder](https://refactoring.guru/images/patterns/content/builder/builder-en.png "Builder")
 
 > Pernah mendengar istilah _"Mending rakit PC"_ yang viral belakangan ini? Istilah ini membuktikan bahwa PC adalah perangkat yang dirakit dari beberapa komponen terpisah. Berbeda dengan Laptop, Smartphone, maupun Tablet yang dirakit langsung oleh perusahaan perakit, PC memberikan banyak pilihan dan fleksibilitas yang diberikan kepada pengguna untuk memilih komponen sesuai kebutuhan dan budget yang dimiliki mereka masing-masing.
 
-Builder merupakan design pattern yang dapat mempermudah pembuatan berbagai macam variasi class meski dengan model yang berbeda.
+**Builder** merupakan design pattern yang dapat mempermudah pembuatan berbagai macam variasi class meski dengan model yang berbeda.
 
-![Class House (Rumah) dengan beberapa variasi yang dibuat](https://refactoring.guru/images/patterns/diagrams/builder/problem1.png#center "Class House (Rumah) dengan beberapa variasi yang dibuat")
+![Class House (Rumah) dengan beberapa variasi yang dibuat](https://refactoring.guru/images/patterns/diagrams/builder/problem1.png "Class House (Rumah) dengan beberapa variasi yang dibuat")
 
-![Classic class constructor, too long parameters, unused at some cases](https://refactoring.guru/images/patterns/diagrams/builder/problem2.png#center "Classic class constructor, too long parameters, unused at some cases")
+![Classic class constructor, too long parameters, unused at some cases](https://refactoring.guru/images/patterns/diagrams/builder/problem2.png "Classic class constructor, too long parameters, unused at some cases")
 
 Berbeda dengan Constructor yang mengharuskan Client untuk memasukkan beberapa parameter untuk mendeklarasikan object (dimana dalam beberapa kasus tertentu, beberapa parameter tidak pernah digunakan alias _useless_), Builder class dapat memberikan fleksibilitas Client dalam menentukan/mendeklarasikan object yang mereka inginkan tanpa harus bergantung pada setiap attribute yang mereka inginkan.
 
-![Builder class structures](https://refactoring.guru/images/patterns/diagrams/builder/solution1.png#center "Builder class structures")
+![Builder class structures](https://refactoring.guru/images/patterns/diagrams/builder/solution1.png "Builder class structures")
 
 Builder menggunakan beberapa method/object yang dideklarasikan oleh client maupun *director* untuk kemudian dideklarasikan/dibuatkan/dikembalikan sebagai sebuah object. Penggunaan Builder juga harus mencakup deklarasi attribute tersendiri (sebagai setter) dalam builder class itu sendiri sebelum dapat dikembalikan sebagai sebuah object.
 
@@ -88,7 +88,7 @@ public class RobotDirector {
 
 ## UML Model
 
-![Builder](../image/creational/builder.png#center "Builder")
+![Builder](../image/creational/builder.png "Builder")
 
 ## Contoh kasus A: Robot
 

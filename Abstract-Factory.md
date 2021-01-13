@@ -1,22 +1,22 @@
 [Source Code](../tree/main/src/ohmypatt/patt/creational/abstractfactory) | [refactoring.guru](https://refactoring.guru/design-patterns/abstract-factory) | [sourcemaking.com](https://sourcemaking.com/design_patterns/abstract_factory)
 
-![Abstract Factory](https://refactoring.guru/images/patterns/content/abstract-factory/abstract-factory-en.png#center "Abstract Factory")
+![Abstract Factory](https://refactoring.guru/images/patterns/content/abstract-factory/abstract-factory-en.png "Abstract Factory")
 
 > Pembuatan industri furniture melibatkan beberapa basis model yang berbeda (misal sofa, lemari, meja, ranjang) meski pada dasarnya adalah Furniture.
 >
 > Karena pembuatan beberapa model furniture tidak sama ragamnya karena mencakup material, rangka, dan slot yang berbeda dan tidak semua furniture memilikinya, maka penggunaan Abstract Factory sangat dibutuhkan dalam pembuatan ragam model furniture dengan jenis model & style yang berbeda-beda.
 
-Factory method dan Abstract factory adalah 2 design pattern yang menerapkan teknik-teknik deklarasi class yang dilakukan dengan melakukan passing parameter yang diberikan oleh Client untuk mengembalikan Object yang dibuat oleh class perantaranya yaitu **Factory**.
+**Factory method dan Abstract factory** adalah 2 design pattern yang menerapkan teknik-teknik deklarasi class yang dilakukan dengan melakukan passing parameter yang diberikan oleh Client untuk mengembalikan Object yang dibuat oleh class perantaranya yaitu **Factory**.
 
 **Abstract factory** menggunakan satu abstract method untuk memanggil/mendeklarasikan class yang dilakukan oleh subclass yang mendeklarasikan **berbagai macam** object.
 
-![Ragam model furniture](https://refactoring.guru/images/patterns/diagrams/abstract-factory/problem-en.png#center "Ragam model furniture")
+![Ragam model furniture](https://refactoring.guru/images/patterns/diagrams/abstract-factory/problem-en.png "Ragam model furniture")
 
 Berbeda dengan Factory method, Abstract class **mampu mengembalikan/memproduksi 2 atau lebih jenis class beserta turunannya** dimana pembuatan object mencakup beberapa model class dengan pengerjaan masing-masing model terfokuskan pada konteks yang berlaku (misal FurnitureFactory menggunakan `createFurniture()` untuk bikin Furniture beserta turunan modelnya (sofa, lemari, meja, dll.) dimana pengerjaan turunan modelnya (misal Sofa) dilakukan secara tersendiri oleh turunan Factory-nya (SofaFactory)).
 
 ## UML Model
 
-![Abstract Factory](image/creational/abstract-factory.png#center "Abstract Factory")
+![Abstract Factory](image/creational/abstract-factory.png "Abstract Factory")
 
 ## Contoh kasus: Furniture
 

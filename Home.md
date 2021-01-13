@@ -1,4 +1,4 @@
-<p align="center" style="text-align:center"><img src="image/oh-my-patt.png#center" alt="Oh-My-Patt Design Patterns" /></p>
+<p align="center" style="text-align:center"><img src="image/oh-my-patt.png" alt="Oh-My-Patt Design Patterns" /></p>
 
 > The series of design patterns in COMP6122 - Framework Layer Architectures.
 

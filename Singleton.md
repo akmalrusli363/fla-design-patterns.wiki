@@ -1,10 +1,10 @@
 [Source Code](../tree/main/src/ohmypatt/patt/creational/singleton) | [refactoring.guru](https://refactoring.guru/design-patterns/singleton) | [sourcemaking.com](https://sourcemaking.com/design_patterns/singleton)
 
-![Singleton](https://refactoring.guru/images/patterns/content/singleton/singleton.png#center "Singleton")
+![Singleton](https://refactoring.guru/images/patterns/content/singleton/singleton.png "Singleton")
 
 > The most basic & simplest type of creational design pattern. Just define a private constructor & call for a instance to define a object.
 
-Singleton merupakan design pattern yang paling sederhana yang bertujuan untuk membatasi deklarasi menjadi hanya 1 instance/object dalam sebuah class. Dalam Singleton, hanya ada 1 object dari class tersebut yang dapat dibuat untuk class client, yaitu _instance_ itu sendiri. Setiap pemanggilan object berikutnya yang dilakukan oleh client, object akan dipanggilkan langsung dari instance yang sudah dibuatkan oleh class tersebut.
+**Singleton** merupakan design pattern yang paling sederhana yang bertujuan untuk membatasi deklarasi menjadi hanya 1 instance/object dalam sebuah class. Dalam Singleton, hanya ada 1 object dari class tersebut yang dapat dibuat untuk class client, yaitu _instance_ itu sendiri. Setiap pemanggilan object berikutnya yang dilakukan oleh client, object akan dipanggilkan langsung dari instance yang sudah dibuatkan oleh class tersebut.
 
 Sederhananya, client tidak bisa membuat object dari suatu class lebih dari 1 kali, sebaliknya object tersebut kemudian memanggil instance/object pertama sudah dibuatkan oleh class tersebut.
 
@@ -12,7 +12,7 @@ Sederhananya, client tidak bisa membuat object dari suatu class lebih dari 1 kal
 
 ### UML Model
 
-![Singleton](../image/creational/singleton.png#center "Singleton")
+![Singleton](../image/creational/singleton.png "Singleton")
 
 ### Contoh code
 
