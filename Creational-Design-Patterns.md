@@ -8,7 +8,7 @@ Ada 5 jenis creational design patterns:
 
 1. [Singleton](Singleton)
 2. [Factory Method](Factory-Method)
-3. [Abstract Method](Abstract-Method)
+3. [Abstract Factory](Abstract-Factory)
 4. [Builder](Builder)
 5. [Prototype](Prototype)
 
