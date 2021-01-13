@@ -1,26 +1,18 @@
 [Source Code](../tree/main/src/ohmypatt/patt/structural/adapter) | [refactoring.guru](https://refactoring.guru/design-patterns/adapter) | [sourcemaking.com](https://sourcemaking.com/design_patterns/adapter)
 
-![Adapter](https://refactoring.guru/images/patterns/content/adapter/adapter-en.png "Adapting Wheel-based car to Rail-based vehicle")
+![Adapter](image/structural/adapter.png "Adapter")
 
-> Penjualan smartphone di Indonesia sangatlah subur! Bahkan di tahun 2020, di saat pandemi Corona (COVID-19), ketika seluruh umat manusia menjalankan kegiatannya dari rumah _(meski ada yang harus kerja ke kantor dengan protokol kesehatan)_, smartphone menjadi salah satu benda yang paling berjasa bagi umat manusia di Indonesia dan di seluruh dunia.
->
-> Hal itu terbukti dengan fungsionalitas yang paling lengkap dibanding benda-benda lainnya. Tidak hanya sekedar menjadi alat komunikasi, namun juga untuk mengeksplorasi dunia & mengenal ilmu pengetahuan lebih dalam. Smartphone saat ini hadir dengan berbagai tipe colokan charger mulai dari Micro-USB, USB-C, Lightning, Wireless Charging, Magnetic Port, dan terbaru adalah _MagSafe_ untuk iPhone 12.
->
-> Apa yang kalian lakukan di rumah bila smartphone yang kalian beli ternyata adalah smartphone pertama kalian dengan USB-C, Lightning, Wireless charging, atau Magnetic port? Kalian semua pasti pusing apalagi jika smartphone yang kalian beli tidak ada kepala colokannya atau kabelnya sama sekali! Cukup merepotkan bukan?
->
-> Sebagai gantinya apakah kalian harus menabung beli kabel baru atau beli adapter lalu gunakan dengan kabel yang ada?
-
-Adapter merupakan design pattern yang menghubungkan antara sebuah class yang dibuat oleh Client dengan class/package/library lain (3rd party) dengan bantuan middle class. Dengan memanfaatkan class penengah, data-data maupun attribute yang digunakan oleh client dapat compatible dengan attribute pada class luaran (3rd party).
+**Adapter** adalah design pattern yang menghubungkan antara sebuah class yang dibuat oleh Client dengan class/package/library lain (3rd party) dengan bantuan middle class. Dengan memanfaatkan class penengah, data-data maupun attribute yang digunakan oleh client dapat compatible dengan attribute pada class luaran (3rd party).
 
 Salah satu contoh penerapan adapter adalah adapter antara JSON dan XML dimana kedua jenis object data ini tidak kompatibel secara langsung namun dapat dikomversikan dengan bantuan middle class. Selain itu, ada banyak contoh-contoh lain dimana Client dapat menggunakan design pattern ini untuk mengadaptasi class library terhadap class Client.
 
 ## UML Model
 
-![Adapter](image/structural/adapter.png "Adapter")
+![Adapter Model](image/structural/adapter-model.png "Adapter Model")
 
 ## Contoh: XML ↔ JSON
 
-![Web Adapter](image/structural/adapter-web-and-mobile.png "Adapter")
+![Web Adapter](image/structural/adapter-web-and-mobile.png "Web Adapter")
 
 Dalam mengadaptasi data antara XML dengan JSON (Web ke mobile, Oracle ke MySQL, maupun pasangan yang berbeda jenisnya), kita perlu mengetahui bahwa dalam mengadaptasi kedua jenis data tersebut tidak memerlukan penulisan ulang data maupun code yang dapat memperlama pengerjaan code dalam sebuah project.
 
