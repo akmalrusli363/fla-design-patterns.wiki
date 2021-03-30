@@ -2,6 +2,8 @@
 
 > The series of design patterns in COMP6122 - Framework Layer Architectures.
 
+> **CATATAN:** Dokumentasi dalam GitHub Wiki ini **masih belum lengkap** dan memerlukan adaptasi dari laman GitHub Pages. Untuk penjelasan lengkap dan terupdate, silakan cek di [laman GitHub Pages](https://akmalrusli363.github.io/fla-design-patterns).
+
 Hai teman-teman, selamat datang di GitHub Wiki Framework Layer Architectures (FLA)! Kali ini saya kembali menuliskan ringkasan materi-materi FLA melalui Repository, Wiki, dan GitHub Pages dengan **100% asli hasil pembelajaran saya**.
 
 Oh iya, perkenalkan **"Oh-My-Patt!"**, sebuah laman Design Pattern berbahasa Indonesia dimana anda akan terjun ke dalam alam dunia Design Pattern dengan penyajian materi yang menarik & lengkap melalui project ini.
