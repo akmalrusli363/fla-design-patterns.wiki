@@ -894,16 +894,6 @@ Karena **memento** memerlukan resource tambahan untuk menyimpan state, maka pema
 
 Selain itu, pemakaian **memento** juga mewajibkan object yang dibuatkan snapshot/state harus dalam keadaan *deep-copied* agar keberadaan setiap state yang tersimpan dalam history tidak terpengaruhi oleh perubahan baru sama sekali.
 
-### Honorable Mention: Notepad
-
-![Notepad](image/behavioral/memento-notepad.png "Notepad")
-
-**Notepad** merupakan salah satu aplikasi legendaris yang sudah ada dalam Microsoft Windows sejak Windows 1.0 dimana keberadaan fitur yang ada dalam Windows sendiri tidak mengalami perubahan yang sangat signifikan.
-
-Salah satu masalah yang sering dibahas pada aplikasi Notepad adalah keberadaan **Undo yang hanya bisa kembali ke satu state sebelumnya** dan ketika user ingin melakukan *undo* kembali, maka dokumen yang ter-*undo* kembali ke state terbarunya. Hal ini memang sedikit membuat para text editor sedikit kewalahan apalagi ketika editor harus mengkoreksikan kesalahan dalam file yang dikerjakan di Notepad.
-
-Sebagai gantinya, sebagian user lebih memilih untuk menggunakan text editor lain seperti **Sublime**, **Visual Studio Code**, dan **Notepad++** sebagai text editor yang keberadaan fiturnya lebih lengkap dan lebih interaktif dibanding Notepad yang fiturnya sangat minim dan apa adanya.
-
 
 ## Referensi
 
