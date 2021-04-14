@@ -1,3 +1,5 @@
+[Source Code](../tree/main/src/ohmypatt/patt/structural) | [refactoring.guru](https://refactoring.guru/design-patterns/structural-patterns) | [sourcemaking.com](https://sourcemaking.com/design_patterns/structural_patterns)
+
 <p align="center" style="text-align:center"><img src="image/structural.png" alt="Structural Design Patterns" height="200" class="thumbnail" /></p>
 
 <p align="center" style="text-align:center"><img src="image/structural/structural-model.png" alt="Structural Design Patterns Model" class="center" /></p>
